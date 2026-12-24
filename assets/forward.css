@@ -1,0 +1,316 @@
+/* Choosing a page, the suggestions and the questions about deleted pages. Also on the lists of posts, where the
+   style of our pages is not loaded: every color has a value of its own. */
+.openplug-forward-picker {
+	position: relative;
+	display: inline-block;
+	width: 100%;
+	max-width: 30em;
+}
+
+.openplug-forward-picker input[type="text"] {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+}
+
+.openplug .openplug-forward-options,
+.openplug-forward-options {
+	position: absolute;
+	z-index: 20;
+	top: 100%;
+	right: 0;
+	left: 0;
+	max-height: 300px;
+	margin: 4px 0 0;
+	padding: 4px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	box-shadow: 0 6px 24px rgb(0 0 0 / 14%);
+	overflow-y: auto;
+	list-style: none;
+}
+
+.openplug-forward-options li {
+	margin: 0;
+	padding: 8px 8px;
+	border-radius: 4px;
+	overflow-wrap: anywhere;
+	cursor: pointer;
+}
+
+.openplug-forward-options span,
+.openplug-forward-path {
+	font-size: 13px;
+	font-weight: 400;
+	color: #50575e;
+}
+
+.openplug-forward-options li:hover,
+.openplug-forward-options li[aria-selected="true"] {
+	background: #f6f7f7;
+}
+
+.openplug-forward-options li[aria-selected="true"] {
+	outline: 2px solid var(--wp-admin-theme-color, #3858e9);
+	outline-offset: -2px;
+}
+
+.openplug-forward-options .is-note {
+	color: #50575e;
+	cursor: default;
+}
+
+/* The list must not be cut by the edge of the group */
+.openplug .openplug-panel:has(.openplug-forward-picker) {
+	overflow: visible;
+}
+
+.openplug-forward-says:empty {
+	display: none;
+}
+
+.openplug .openplug-forward-says p {
+	margin: 0;
+	font-size: 14px;
+	color: inherit;
+}
+
+.openplug .openplug-forward-says .openplug-mood {
+	display: block;
+}
+
+.openplug .openplug-forward-says .openplug-mood::before {
+	display: inline-block;
+	margin-right: 8px;
+}
+
+.openplug-forward-says p + p {
+	margin-top: 8px !important;
+}
+
+.openplug-forward-says code,
+.openplug-forward-path,
+.openplug-forward-told code {
+	overflow-wrap: anywhere;
+}
+
+.openplug-forward-told ul {
+	margin: 4px 0 8px;
+}
+
+.openplug-forward-told .openplug-forward-outcome.is-bad,
+.openplug-forward-pairs .openplug-forward-outcome.is-bad {
+	color: #b32d2e;
+}
+
+.openplug-forward-outcome.is-good {
+	color: #00701a;
+}
+
+/* The days of a redirect are long: they go on two lines before they reach the next column. */
+.openplug .wp-list-table .openplug-tag {
+	white-space: normal;
+}
+
+.openplug .wp-list-table .column-code {
+	font-family: inherit;
+}
+
+#openplug-forward-file {
+	margin-top: 24px;
+}
+
+.openplug .wp-list-table .no-items td {
+	padding: 16px 12px;
+}
+
+/* Nothing to select in an empty list */
+.openplug .wp-list-table:has(.no-items) .check-column input {
+	visibility: hidden;
+}
+
+.openplug .openplug-forward-pairs .openplug-forward-wrong {
+	color: #b32d2e;
+}
+
+.openplug-forward-picker input[aria-invalid="true"]:not(:focus) {
+	border-color: #b32d2e;
+}
+
+/* Not found */
+.openplug .openplug-forward-about {
+	clear: both;
+	max-width: 80ch;
+	margin: 8px 0 16px;
+	color: #50575e;
+}
+
+.openplug-forward-all {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	margin: 0 0 16px;
+	padding: 16px 24px;
+	border: 1px solid #e2e4e7;
+	border-radius: 8px;
+	background: #fff;
+}
+
+.openplug .openplug-forward-all p {
+	flex: 1 1 20em;
+	margin: 0;
+}
+
+.openplug-forward-guess {
+	display: block;
+	margin-bottom: 8px;
+	overflow-wrap: anywhere;
+}
+
+.openplug .wp-list-table :is(.column-url, .column-source, .column-target, .column-referrer, .column-page) {
+	overflow-wrap: anywhere;
+}
+
+.openplug .wp-list-table :is(.column-hits, .column-people) {
+	width: 80px;
+}
+
+.openplug .wp-list-table .column-last_hit {
+	width: 130px;
+}
+
+/* Deleted pages */
+.openplug-forward-ask + .openplug-forward-ask {
+	margin-top: 16px;
+	padding-top: 24px;
+	border-top: 1px solid #e2e4e7;
+}
+
+.openplug-forward-ask p {
+	margin: 0 0 8px;
+}
+
+.openplug-forward-answers {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+}
+
+.openplug-forward-answers .openplug-forward-picker {
+	flex: 1 1 18em;
+}
+
+.openplug-forward-notice .openplug-forward-ask {
+	padding: 0 0 12px;
+}
+
+/* First steps */
+.openplug-forward-pairs {
+	margin: 0;
+}
+
+.openplug .openplug-forward-pairs li {
+	margin: 0;
+	padding: 16px 0;
+	border-top: 1px solid #e2e4e7;
+}
+
+.openplug-forward-pairs li:first-child {
+	border-top: 0;
+}
+
+.openplug-forward-pairs label {
+	display: block;
+	margin-bottom: 8px;
+	overflow-wrap: anywhere;
+}
+
+.openplug .openplug-forward-pairs p {
+	margin: 4px 0 0;
+}
+
+@media (max-width: 782px) {
+	.openplug .wp-list-table > tbody > tr.no-items > td {
+		padding: 16px !important;
+	}
+
+	.openplug-forward-all .button,
+	.openplug-forward-answers .button {
+		width: 100%;
+	}
+
+	.openplug-forward-answers .button-link {
+		min-height: 40px;
+	}
+}
+
+/* What arrives from another plugin or from a file */
+.openplug .openplug-forward-found {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 16px;
+}
+
+.openplug-forward-preview {
+	margin: 0 0 12px;
+}
+
+.openplug-forward-preview td {
+	overflow-wrap: anywhere;
+}
+
+.openplug-forward-already,
+.openplug-forward-wrongs {
+	margin: 16px 0;
+}
+
+.openplug-forward-wrongs summary {
+	cursor: pointer;
+}
+
+.openplug .openplug-forward-go {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin-top: 16px;
+}
+
+/* Links to repair */
+.openplug-forward-link {
+	display: flex;
+	gap: 8px;
+}
+
+.openplug-forward-link > input[type="checkbox"] {
+	flex: none;
+	margin-top: 4px;
+}
+
+.openplug-forward-link > div {
+	flex: 1;
+	min-width: 0;
+}
+
+.openplug-forward-link label {
+	margin: 0;
+}
+
+.openplug-forward-before,
+.openplug-forward-after {
+	display: block;
+}
+
+.openplug-forward-before {
+	color: #50575e;
+}
+
+.openplug-forward-after {
+	margin-top: 8px;
+}
