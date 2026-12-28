@@ -150,8 +150,8 @@ export async function browser(admin) {
     check('browser: suggested by name', await b.run(`document.querySelector('#openplug-forward-where-0').value`) === 'Quagga menu');
     await b.run(`(()=>{const f=document.querySelector('#openplug-forward-where-0');f.value='';f.dispatchEvent(new Event('input',{bubbles:true}))})()`);
     await b.type('#openplug-forward-where-1', 'Quagga pricelist');
-    await b.run(`document.querySelector('.openplug-step .button-primary').click()`);
-    check('browser: the field to correct is ready', await b.until(`document.activeElement.id==='openplug-forward-where-1'&&document.activeElement.value==='Quagga pricelist'`), await b.run('document.activeElement.outerHTML'));
+    await b.run(`(()=>{window.before=1;document.querySelector('.openplug-step .button-primary').click()})()`);
+    check('browser: the field to correct is ready', await b.until(`!window.before&&document.readyState==='complete'&&document.activeElement.id==='openplug-forward-where-1'&&document.activeElement.value==='Quagga pricelist'`), await b.run('document.activeElement.outerHTML'));
     check('browser: what was cleared stays cleared', await b.run(`document.querySelector('#openplug-forward-where-0').value`) === '');
     await b.type('#openplug-forward-where-1', 'Quagga contacts');
     await b.until(`document.querySelectorAll('#openplug-forward-where-1 ~ ul [role=option]').length===1`);

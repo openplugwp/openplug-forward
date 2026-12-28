@@ -52,9 +52,10 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 - The links to repair: the page that has each, and its address. The pages are read in the background, on the site.
 - The permalinks of before, until you choose to stop following them.
 - Three database tables, six options, some temporary ones, and a note on the pages in the trash that got a redirect.
-- It contacts no other server. If you turn on the email about what breaks, it leaves through your site, to the address chosen in Home.
+- For its work it contacts no other server. If you turn on the email about what breaks, it leaves through your site, to the address chosen in Home.
 - The last OpenPlugWP plugin you delete also takes away the settings they share.
 - Deleting the plugin removes all of this, and your redirects stop working. Export them first if you need them. The links you updated in your pages stay updated.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 
