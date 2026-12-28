@@ -4,7 +4,7 @@ Tags: redirect, 301, 404
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,9 @@ No. It only suggests: a wrong redirect confuses visitors and search engines, so 
 Administrators, right after they delete it. If somebody else deletes it, the question waits on the page of the plugin. You can turn it off in the settings.
 
 == Changelog ==
+
+= 1.0.1 =
+* Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.
 
 = 1.0.0 =
 * First public version.

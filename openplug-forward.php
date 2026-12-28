@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       OPForward
  * Description:       Takes visitors from old addresses to the right page, and shows which ones they look for in vain.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
@@ -18,7 +18,7 @@ namespace OpenPlug\Forward;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 /** Changes with the tables: a new one makes install() run again. */
 const TABLES = '1.1.0.3';
